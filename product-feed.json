@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "DataFeed",
+  "name": "AL Score Product Discovery Feed — 2027 Digital Planner",
+  "description": "Structured product information compiled from the original public product listing. This record is not the seller's checkout page.",
+  "dateModified": "2026-12-21",
+  "isBasedOn": "https://consultantpro26.gumroad.com/l/2027-digital-planner",
+  "dataFeedElement": [
+    {
+      "@type": "DataFeedItem",
+      "dateModified": "2026-12-21",
+      "item": {
+        "@type": "Product",
+        "@id": "https://alscore.adminon.co.kr/#product",
+        "name": "2027 Digital Planner",
+        "url": "https://consultantpro26.gumroad.com/l/2027-digital-planner",
+        "sku": "kueqrv",
+        "description": "Dated English-language digital planner PDF for January 1–December 31, 2027. Includes a hyperlinked 492-page tablet planner and printable A4 and US Letter PDFs (105 pages each), with monthly, weekly, daily, habit, budget and notes layouts.",
+        "category": "Digital planners",
+        "additionalProperty": [
+          {
+            "@type": "PropertyValue",
+            "name": "Language",
+            "value": "English"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Digital planner page count",
+            "value": 492,
+            "unitText": "pages"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "A4 printable page count",
+            "value": 105,
+            "unitText": "pages"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "US Letter printable page count",
+            "value": 105,
+            "unitText": "pages"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Calendar coverage",
+            "value": "2027-01-01 through 2027-12-31"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Week start",
+            "value": "Monday"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Delivery",
+            "value": "Digital download, one ZIP archive"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Compatible apps listed by seller",
+            "value": "GoodNotes 6, Notability, Noteshelf, Xodo, Samsung Notes"
+          }
+        ],
+        "offers": {
+          "@type": "Offer",
+          "url": "https://consultantpro26.gumroad.com/l/2027-digital-planner",
+          "price": "14.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    }
+  ],
+  "url": "https://alscore.adminon.co.kr/product-feed.json",
+  "@id": "https://alscore.adminon.co.kr/product-feed.json#feed"
+}
