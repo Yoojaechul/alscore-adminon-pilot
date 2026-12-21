@@ -1,0 +1,101 @@
+{
+  "scope": "local_validator_only",
+  "run_at": "2026-12-21T18:45:38+09:00",
+  "target_checks": 2000,
+  "completed_checks": 1512,
+  "passed_checks": 1512,
+  "failed_checks": 0,
+  "scenario_count": 378,
+  "accepted_scenarios": 216,
+  "expected_rejection_scenarios": 162,
+  "actual_rejection_scenarios": 162,
+  "cases": [
+    {
+      "id": "VC-01",
+      "title_ko": "정상 데이터 직렬화",
+      "title_en": "Valid data serialization",
+      "desc_ko": "정상 입력을 일관된 구조로 변환",
+      "desc_en": "Convert valid input to a consistent structure",
+      "scenarios": 54,
+      "passed_checks": 216,
+      "total_checks": 216,
+      "expected_rejections": 0,
+      "actual_rejections": 0
+    },
+    {
+      "id": "VC-02",
+      "title_ko": "선택 정보 생략 처리",
+      "title_en": "Optional-field handling",
+      "desc_ko": "누락된 선택 항목을 임의 생성하지 않음",
+      "desc_en": "Do not fabricate missing optional values",
+      "scenarios": 54,
+      "passed_checks": 216,
+      "total_checks": 216,
+      "expected_rejections": 0,
+      "actual_rejections": 0
+    },
+    {
+      "id": "VC-03",
+      "title_ko": "식별정보 변조 방어",
+      "title_en": "Identifier tampering prevention",
+      "desc_ko": "변조된 식별정보 입력 차단",
+      "desc_en": "Reject altered identifiers",
+      "scenarios": 54,
+      "passed_checks": 216,
+      "total_checks": 216,
+      "expected_rejections": 54,
+      "actual_rejections": 54
+    },
+    {
+      "id": "VC-04",
+      "title_ko": "외부 목적지 불일치",
+      "title_en": "Destination mismatch prevention",
+      "desc_ko": "원본과 불일치하는 외부 목적지 차단",
+      "desc_en": "Reject destinations that conflict with the source",
+      "scenarios": 54,
+      "passed_checks": 216,
+      "total_checks": 216,
+      "expected_rejections": 54,
+      "actual_rejections": 54
+    },
+    {
+      "id": "VC-05",
+      "title_ko": "근거 없는 주장 제거",
+      "title_en": "Unsupported claim filtering",
+      "desc_ko": "근거 없는 주장 배제",
+      "desc_en": "Remove unsupported claims",
+      "scenarios": 54,
+      "passed_checks": 216,
+      "total_checks": 216,
+      "expected_rejections": 0,
+      "actual_rejections": 0
+    },
+    {
+      "id": "VC-06",
+      "title_ko": "미확인 메타데이터 제거",
+      "title_en": "Unverified metadata removal",
+      "desc_ko": "허용되지 않는 공개 필드 제거",
+      "desc_en": "Remove unapproved public fields",
+      "scenarios": 54,
+      "passed_checks": 216,
+      "total_checks": 216,
+      "expected_rejections": 0,
+      "actual_rejections": 0
+    },
+    {
+      "id": "VC-07",
+      "title_ko": "형식 오류 차단",
+      "title_en": "Invalid input rejection",
+      "desc_ko": "입력 형식 오류 차단",
+      "desc_en": "Reject malformed input",
+      "scenarios": 54,
+      "passed_checks": 216,
+      "total_checks": 216,
+      "expected_rejections": 54,
+      "actual_rejections": 54
+    }
+  ],
+  "external_ai_results": null,
+  "click_count": null,
+  "purchase_results": null
+}
