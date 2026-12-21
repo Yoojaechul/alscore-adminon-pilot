@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Types 610 / 611 / 612 conveyor accessory rollers — Independent research record",
+  "url": "https://alscore.adminon.co.kr/industrial-samples.html#rollex-610-611-612",
+  "dateModified": "2026-12-21",
+  "isBasedOn": "https://rollex-group.com/en/accessories",
+  "mainEntity": {
+    "@context": "https://schema.org",
+    "@type": "ProductGroup",
+    "@id": "https://alscore.adminon.co.kr/rollex-610-611-612.json#product",
+    "name": "Types 610 / 611 / 612 conveyor accessory rollers",
+    "brand": {
+      "@type": "Brand",
+      "name": "Rollex Förderelemente"
+    },
+    "model": "610 / 611 / 612",
+    "url": "https://rollex-group.com/en/accessories",
+    "additionalProperty": [
+      {
+        "@type": "PropertyValue",
+        "name": "Type 610",
+        "value": "Plastic; 100 N load capacity"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Type 611",
+        "value": "Plastic; 100 N load capacity"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Type 612",
+        "value": "Steel; 200 N load capacity"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Shaft options",
+        "value": "6 mm or 8 mm"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Applications",
+        "value": "Flow racks, guide rails, roller conveyors, packaging machines, drive-belt guidance"
+      }
+    ],
+    "subjectOf": {
+      "@type": "WebPage",
+      "url": "https://rollex-group.com/en/accessories"
+    }
+  },
+  "description": "Independent technical comparison, not an authorized merchant feed. No price or availability inferred."
+}

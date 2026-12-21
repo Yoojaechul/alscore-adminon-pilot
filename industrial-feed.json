@@ -1,0 +1,177 @@
+{
+  "@context": "https://schema.org",
+  "@type": "DataFeed",
+  "name": "AL Score industrial technical research sample",
+  "dateModified": "2026-12-21",
+  "dataFeedElement": [
+    {
+      "@type": "DataFeedItem",
+      "item": {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "@id": "https://alscore.adminon.co.kr/ifm-pt5504.json#product",
+        "name": "PT5504 pressure transmitter",
+        "brand": {
+          "@type": "Brand",
+          "name": "ifm electronic"
+        },
+        "model": "PT5504",
+        "url": "https://www.ifm.com/gb/en/product/PT5504",
+        "additionalProperty": [
+          {
+            "@type": "PropertyValue",
+            "name": "Application",
+            "value": "Mobile machinery; liquids and gases"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Pressure type",
+            "value": "Relative"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Measuring range",
+            "value": "0–10 bar"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Analogue output",
+            "value": "4–20 mA"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Supply voltage",
+            "value": "8–32 V DC"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Process connection",
+            "value": "G 1/4 external thread"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Operating ambient temperature",
+            "value": "−40 to +100 °C"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Protection",
+            "value": "IP67; IP69K (datasheet)"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Datasheet revision",
+            "value": "PT5504-00, 2023-04-13"
+          }
+        ],
+        "subjectOf": [
+          {
+            "@type": "WebPage",
+            "url": "https://www.ifm.com/gb/en/product/PT5504"
+          },
+          {
+            "@type": "DigitalDocument",
+            "url": "https://media.ifm.com/dam/d3dc1888-8cd4-4e05-b055-f22fbb6372f7/Original/PT5504-00_EN-GB.pdf"
+          }
+        ]
+      }
+    },
+    {
+      "@type": "DataFeedItem",
+      "item": {
+        "@context": "https://schema.org",
+        "@type": "ProductGroup",
+        "@id": "https://alscore.adminon.co.kr/banner-m18-3.json#product",
+        "name": "M18-3 Series photoelectric sensors",
+        "brand": {
+          "@type": "Brand",
+          "name": "Banner Engineering"
+        },
+        "model": "M18-3 Series",
+        "url": "https://www.bannerengineering.com/us/en/products/sensors/photoelectric-sensors/m18-3-series.html",
+        "additionalProperty": [
+          {
+            "@type": "PropertyValue",
+            "name": "Form factor",
+            "value": "18 mm threaded metal barrel"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Housing",
+            "value": "Nickel-plated brass"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Emitter",
+            "value": "Visible red light"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Ambient temperature",
+            "value": "−40 to +70 °C"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Sensing mode options",
+            "value": "Emitter/receiver, polarized retroreflective, retroreflective, diffuse, fixed field"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Document",
+            "value": "Product manual dated 10 Apr 2026"
+          }
+        ],
+        "subjectOf": {
+          "@type": "WebPage",
+          "url": "https://www.bannerengineering.com/us/en/products/sensors/photoelectric-sensors/m18-3-series.html"
+        }
+      }
+    },
+    {
+      "@type": "DataFeedItem",
+      "item": {
+        "@context": "https://schema.org",
+        "@type": "ProductGroup",
+        "@id": "https://alscore.adminon.co.kr/rollex-610-611-612.json#product",
+        "name": "Types 610 / 611 / 612 conveyor accessory rollers",
+        "brand": {
+          "@type": "Brand",
+          "name": "Rollex Förderelemente"
+        },
+        "model": "610 / 611 / 612",
+        "url": "https://rollex-group.com/en/accessories",
+        "additionalProperty": [
+          {
+            "@type": "PropertyValue",
+            "name": "Type 610",
+            "value": "Plastic; 100 N load capacity"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Type 611",
+            "value": "Plastic; 100 N load capacity"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Type 612",
+            "value": "Steel; 200 N load capacity"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Shaft options",
+            "value": "6 mm or 8 mm"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Applications",
+            "value": "Flow racks, guide rails, roller conveyors, packaging machines, drive-belt guidance"
+          }
+        ],
+        "subjectOf": {
+          "@type": "WebPage",
+          "url": "https://rollex-group.com/en/accessories"
+        }
+      }
+    }
+  ]
+}
