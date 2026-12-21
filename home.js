@@ -81,7 +81,7 @@
     }
     body.append(elt('h3',tr('확인 기준','Check criteria')),list);
     const note=elt('div',undefined,'modal-note');
-    note.append(elt('p',tr('시험 일시: 2026.12.21 18:45:38 KST · 상품정보 처리 검증','Tested: Dec 21, 2026, 18:45:38 KST · Product information processing checks')),elt('p',tr('AI 검색·추천, 판매처 유입, 구매 효과: 아직 미측정','AI search, recommendations, seller referrals and purchase effects: not yet measured')),elt('p',tr('모의 시험 결과를 항목별로 집계했으며, 실제 고객 사례가 아닙니다.','Aggregated simulated test results, not customer case studies.')));
+    note.append(elt('p',tr('시험 일시: 2026.12.21 18:45:38 KST · 상품정보 처리 검증','Tested: Dec 21, 2026, 18:45:38 KST · Product information processing checks')),elt('p',tr('이 기술검사에서는 AI 검색·추천, 판매처 유입, 구매 효과를 측정하지 않았습니다.','This technical check did not measure AI search, recommendations, seller referrals or purchase effects.')),elt('p',tr('모의 시험 결과를 항목별로 집계했으며, 실제 고객 사례가 아닙니다.','Aggregated simulated test results, not customer case studies.')));
     body.append(note);
   }
   qa('[data-case]').forEach(btn=>btn.addEventListener('click',()=>{if(caseDefinitions[btn.dataset.case])openModal('case',btn.dataset.case,btn);}));

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "snapshot_at": "2026-12-21T20:49+09:00",
+  "search": {
+    "target": 2000,
+    "formal_completed": 0,
+    "formal_found": null,
+    "formal_recommended": null,
+    "formal_accuracy_percent": null,
+    "formal_blocked_attempts": 0,
+    "pilot_completed": 2,
+    "pilot_found": 0,
+    "latest_measurement_at": "2026-12-21T20:38+09:00"
+  },
+  "providers": [
+    {
+      "provider": "Perplexity",
+      "pilot_completed": 1,
+      "pilot_found": 0,
+      "formal_completed": 0,
+      "formal_found": null,
+      "formal_recommended": null,
+      "last_test_at": "2026-12-21T20:38+09:00"
+    },
+    {
+      "provider": "Gemini",
+      "pilot_completed": 1,
+      "pilot_found": 0,
+      "formal_completed": 0,
+      "formal_found": null,
+      "formal_recommended": null,
+      "last_test_at": "2026-12-21T20:38+09:00"
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-21",
+      "pilot_completed": 2,
+      "formal_completed": 0,
+      "formal_found": null
+    }
+  ],
+  "learning": {
+    "engine_version": "MVP Rev.01",
+    "unit_checks_passed": 19,
+    "unit_checks_total": 19,
+    "planned_experiments": 6,
+    "evaluated_rules": 0,
+    "approved_rules": 0,
+    "last_rule_test_at": null,
+    "before_after_lift_percent": null
+  }
+}
