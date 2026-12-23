@@ -1,0 +1,406 @@
+{
+  "model": "AL-0.2",
+  "max_score": 1000,
+  "criteria": [
+    {
+      "code": "I01",
+      "category": "상품 식별",
+      "weight": 20,
+      "kind": "bool",
+      "title": "상품명 확인",
+      "method": "공급자/원출처의 현재 명칭과 레코드 명칭 일치"
+    },
+    {
+      "code": "I02",
+      "category": "상품 식별",
+      "weight": 20,
+      "kind": "bool",
+      "title": "모델·SKU 확인",
+      "method": "원출처에서 확인된 모델번호 또는 고유 SKU"
+    },
+    {
+      "code": "I03",
+      "category": "상품 식별",
+      "weight": 20,
+      "kind": "bool",
+      "title": "브랜드·제조사 명시",
+      "method": "원출처의 브랜드/제조사 확인 및 레코드 표시"
+    },
+    {
+      "code": "I04",
+      "category": "상품 식별",
+      "weight": 20,
+      "kind": "bool",
+      "title": "상품 분류 명시",
+      "method": "확인된 업종/카테고리 분류가 레코드에 존재"
+    },
+    {
+      "code": "I05",
+      "category": "상품 식별",
+      "weight": 20,
+      "kind": "bool",
+      "title": "본문 상품명 일치",
+      "method": "보이는 본문의 상품명과 원출처 일치"
+    },
+    {
+      "code": "I06",
+      "category": "상품 식별",
+      "weight": 20,
+      "kind": "bool",
+      "title": "본문 모델번호 일치",
+      "method": "보이는 본문의 모델/SKU와 원출처 일치"
+    },
+    {
+      "code": "I07",
+      "category": "상품 식별",
+      "weight": 20,
+      "kind": "bool",
+      "title": "데이터 식별자 일치",
+      "method": "JSON-LD의 상품명과 모델/SKU가 원본 정보와 일치"
+    },
+    {
+      "code": "I08",
+      "category": "상품 식별",
+      "weight": 20,
+      "kind": "bool",
+      "title": "데이터 브랜드 일치",
+      "method": "JSON-LD의 브랜드와 확인된 원출처 브랜드 일치"
+    },
+    {
+      "code": "I09",
+      "category": "상품 식별",
+      "weight": 20,
+      "kind": "bool",
+      "title": "중복 없는 상품 식별",
+      "method": "승인된 검사 대상 목록 내 고유 상품 ID 중복 없음"
+    },
+    {
+      "code": "I10",
+      "category": "상품 식별",
+      "weight": 20,
+      "kind": "bool",
+      "title": "상품/시리즈 범위 구분",
+      "method": "단일 상품과 상품 그룹 유형 구분이 원본과 일치"
+    },
+    {
+      "code": "S01",
+      "category": "상품 사양",
+      "weight": 25,
+      "kind": "bool",
+      "title": "업종별 필수 사양표",
+      "method": "사전등록된 업종별 평가 필수 사양 목록·버전 존재"
+    },
+    {
+      "code": "S02",
+      "category": "상품 사양",
+      "weight": 25,
+      "kind": "ratio",
+      "title": "필수 사양 충족률",
+      "method": "확인된 필수 사양 수 / 사전등록 필수 사양 수"
+    },
+    {
+      "code": "S03",
+      "category": "상품 사양",
+      "weight": 25,
+      "kind": "ratio",
+      "title": "단위 정합률",
+      "method": "단위가 원출처와 일치하는 항목 수 / 단위 확인대상 항목 수"
+    },
+    {
+      "code": "S04",
+      "category": "상품 사양",
+      "weight": 25,
+      "kind": "ratio",
+      "title": "항목별 근거 보유율",
+      "method": "출처·확인일 있는 사실 항목 수 / 평가 사실 항목 수"
+    },
+    {
+      "code": "S05",
+      "category": "상품 사양",
+      "weight": 25,
+      "kind": "ratio",
+      "title": "본문 사양 표시율",
+      "method": "본문 표에서 원본 명칭·값이 일치하는 항목 수 / 확인된 원본 사양 수"
+    },
+    {
+      "code": "S06",
+      "category": "상품 사양",
+      "weight": 25,
+      "kind": "ratio",
+      "title": "구조화 사양 포함률",
+      "method": "JSON-LD에 명칭·값이 일치하는 항목 수 / 확인된 원본 사양 수"
+    },
+    {
+      "code": "S07",
+      "category": "상품 사양",
+      "weight": 25,
+      "kind": "ratio",
+      "title": "본문-데이터-원본 일치율",
+      "method": "본문·JSON-LD·원본이 모두 일치한 항목 수 / 원본 사양 수"
+    },
+    {
+      "code": "S08",
+      "category": "상품 사양",
+      "weight": 25,
+      "kind": "bool",
+      "title": "옵션·범위 해석 정확성",
+      "method": "옵션·범위·변형의 의미를 독립 원본과 비교, 잘못 결합하지 않음"
+    },
+    {
+      "code": "S09",
+      "category": "상품 사양",
+      "weight": 25,
+      "kind": "bool",
+      "title": "제품 설명 확인",
+      "method": "확인된 제품 설명이 본문에 표시됨"
+    },
+    {
+      "code": "S10",
+      "category": "상품 사양",
+      "weight": 25,
+      "kind": "ratio",
+      "title": "원출처 재검증 정확도",
+      "method": "독립 확인한 일치 사실 수 / 독립 확인한 사실 수"
+    },
+    {
+      "code": "A01",
+      "category": "검색 접근성",
+      "weight": 20,
+      "kind": "bool",
+      "title": "실제 페이지 접근",
+      "method": "대상 공개 URL HTTP 200/정상 본문 실제 관측"
+    },
+    {
+      "code": "A02",
+      "category": "검색 접근성",
+      "weight": 20,
+      "kind": "bool",
+      "title": "정상 보안 연결",
+      "method": "대상 HTTPS 인증서 및 정상 연결 실제 확인"
+    },
+    {
+      "code": "A03",
+      "category": "검색 접근성",
+      "weight": 20,
+      "kind": "ratio",
+      "title": "검색 크롤러 허용률",
+      "method": "robots 정책상 허용된 사전등록 검색 크롤러 수 / 측정 검색 크롤러 수"
+    },
+    {
+      "code": "A04",
+      "category": "검색 접근성",
+      "weight": 20,
+      "kind": "bool",
+      "title": "HTML 색인 차단 없음",
+      "method": "대상 HTML에서 noindex/none 등 차단 지시 없음(HTTP 헤더 별도)"
+    },
+    {
+      "code": "A05",
+      "category": "검색 접근성",
+      "weight": 20,
+      "kind": "bool",
+      "title": "정규 URL 일치",
+      "method": "대상 HTML canonical과 상품 기록 URL 일치"
+    },
+    {
+      "code": "A06",
+      "category": "검색 접근성",
+      "weight": 20,
+      "kind": "bool",
+      "title": "사이트맵 연결",
+      "method": "상품의 정규 URL이 확인 가능한 사이트맵에 있음"
+    },
+    {
+      "code": "A07",
+      "category": "검색 접근성",
+      "weight": 20,
+      "kind": "bool",
+      "title": "사이트 내 연결",
+      "method": "공개 상품 목록/카테고리에서 상품 정규 URL로 연결"
+    },
+    {
+      "code": "A08",
+      "category": "검색 접근성",
+      "weight": 20,
+      "kind": "bool",
+      "title": "초기 HTML 사양 판독",
+      "method": "초기 HTML에서 적어도 하나의 검증 사양 명칭·값 쌍 판독 가능"
+    },
+    {
+      "code": "A09",
+      "category": "검색 접근성",
+      "weight": 20,
+      "kind": "bool",
+      "title": "색인 상태 실제 확인",
+      "method": "공식 검색 관리 도구 또는 관측 근거로 해당 URL 색인 확인"
+    },
+    {
+      "code": "A10",
+      "category": "검색 접근성",
+      "weight": 20,
+      "kind": "bool",
+      "title": "검색 제목·설명 정확성",
+      "method": "상품 식별자가 포함된 제목과 비어있지 않은 메타 설명"
+    },
+    {
+      "code": "T01",
+      "category": "구매 정보",
+      "weight": 20,
+      "kind": "bool",
+      "title": "판매자 확인",
+      "method": "현재 판매/견적 담당 사업자 검증"
+    },
+    {
+      "code": "T02",
+      "category": "구매 정보",
+      "weight": 20,
+      "kind": "bool",
+      "title": "가격 또는 견적 방식",
+      "method": "유효한 공개가격 또는 확인된 견적 요청 방식"
+    },
+    {
+      "code": "T03",
+      "category": "구매 정보",
+      "weight": 20,
+      "kind": "bool",
+      "title": "통화 및 견적 기준",
+      "method": "가격의 통화·조건 또는 견적통화/기준 확인"
+    },
+    {
+      "code": "T04",
+      "category": "구매 정보",
+      "weight": 20,
+      "kind": "bool",
+      "title": "재고·공급 방식",
+      "method": "현재 재고 또는 수주생산/품절 정책 확인"
+    },
+    {
+      "code": "T05",
+      "category": "구매 정보",
+      "weight": 20,
+      "kind": "bool",
+      "title": "배송·전달 방식",
+      "method": "실물 배송 또는 디지털 전달 방식 확인"
+    },
+    {
+      "code": "T06",
+      "category": "구매 정보",
+      "weight": 20,
+      "kind": "bool",
+      "title": "구매 가능 지역",
+      "method": "대상 판매/배송 가능 국가·지역 확인"
+    },
+    {
+      "code": "T07",
+      "category": "구매 정보",
+      "weight": 20,
+      "kind": "bool",
+      "title": "교환·환불·취소 안내",
+      "method": "상품 유형에 해당하는 판매 정책 확인"
+    },
+    {
+      "code": "T08",
+      "category": "구매 정보",
+      "weight": 20,
+      "kind": "bool",
+      "title": "구매·문의 경로 확인",
+      "method": "정당한 구매/견적 요청 경로 확인"
+    },
+    {
+      "code": "T09",
+      "category": "구매 정보",
+      "weight": 20,
+      "kind": "bool",
+      "title": "구매 경로 동작 확인",
+      "method": "공개 주문·문의 목적지 정상 접근 실제 관측(결제 불필요)"
+    },
+    {
+      "code": "T10",
+      "category": "구매 정보",
+      "weight": 20,
+      "kind": "age30",
+      "title": "구매 정보 최신성",
+      "method": "현재 판매 조건의 권한 있는 확인일이 30일 이내"
+    },
+    {
+      "code": "P01",
+      "category": "출처·최신성",
+      "weight": 15,
+      "kind": "bool",
+      "title": "원출처 URL 확보",
+      "method": "검증 기록의 공개 HTTPS 원출처 URL"
+    },
+    {
+      "code": "P02",
+      "category": "출처·최신성",
+      "weight": 15,
+      "kind": "bool",
+      "title": "본문 원출처 연결",
+      "method": "상품 레코드 본문에 확인 원출처 링크"
+    },
+    {
+      "code": "P03",
+      "category": "출처·최신성",
+      "weight": 15,
+      "kind": "bool",
+      "title": "출처 확인일 표시",
+      "method": "상품 본문에 원출처 자료의 확인일 표시"
+    },
+    {
+      "code": "P04",
+      "category": "출처·최신성",
+      "weight": 15,
+      "kind": "bool",
+      "title": "원출처 접근 관측",
+      "method": "원출처 링크가 정상 접근 가능한 실제 기록"
+    },
+    {
+      "code": "P05",
+      "category": "출처·최신성",
+      "weight": 15,
+      "kind": "age30",
+      "title": "출처 점검 최신성",
+      "method": "마지막 원출처 접근 점검일 30일 이내"
+    },
+    {
+      "code": "P06",
+      "category": "출처·최신성",
+      "weight": 15,
+      "kind": "bool",
+      "title": "원출처 주체 확인",
+      "method": "제조사·공식 판매자 또는 승인된 출처 운영자 확인"
+    },
+    {
+      "code": "P07",
+      "category": "출처·최신성",
+      "weight": 15,
+      "kind": "ratio",
+      "title": "근거 원문 대조율",
+      "method": "원문 근거 확인 완료 항목 수 / 평가하는 사실 항목 수"
+    },
+    {
+      "code": "P08",
+      "category": "출처·최신성",
+      "weight": 15,
+      "kind": "bool",
+      "title": "기록 무결성",
+      "method": "보관된 해시/매니페스트와 현재 평가 파일 해시 일치"
+    },
+    {
+      "code": "P09",
+      "category": "출처·최신성",
+      "weight": 15,
+      "kind": "bool",
+      "title": "평가 버전 이력",
+      "method": "원본·개선 버전 ID 및 변경 이력 조회 가능"
+    },
+    {
+      "code": "P10",
+      "category": "출처·최신성",
+      "weight": 15,
+      "kind": "bool",
+      "title": "공개·사용 권한",
+      "method": "해당 상품정보·공개 범위의 권리/동의 검토 증빙"
+    }
+  ]
+}
