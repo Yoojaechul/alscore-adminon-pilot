@@ -1,0 +1,8 @@
+# AI Linker
+
+Public product information pilot. Independent records, not the seller.
+
+## Product records
+- [PT5504 pressure transmitter](https://alscore.adminon.co.kr/products/ifm-pt5504/): [facts](https://alscore.adminon.co.kr/products/ifm-pt5504/facts.txt)
+- [M18-3 Series photoelectric sensors](https://alscore.adminon.co.kr/products/banner-m18-3/): [facts](https://alscore.adminon.co.kr/products/banner-m18-3/facts.txt)
+- [2027 Digital Planner](https://alscore.adminon.co.kr/products/kueqrv/): [facts](https://alscore.adminon.co.kr/products/kueqrv/facts.txt)
