@@ -1,0 +1,21 @@
+# M18-3 Series photoelectric sensors
+
+Independent information record; not a seller or a live inventory quote.
+Identifier: M18-3 Series
+Brand: Banner Engineering
+
+## Specifications
+- Form factor: 18 mm threaded metal barrel
+- Housing: Nickel-plated brass
+- Emitter: Visible red light
+- Ambient temperature: −40 to +70 °C
+- Sensing mode options: Emitter/receiver, polarized retroreflective, retroreflective, diffuse, fixed field
+- Document: Product manual dated 10 Apr 2026
+
+## Sources
+- https://www.bannerengineering.com/us/en/products/sensors/photoelectric-sensors/m18-3-series.html
+Source snapshot date: 2026-12-21
+Snapshot read: 2026-12-23T23:09:04.612218+09:00
+Last recorded source link state: pass
+Current price, stock and lead time: not independently confirmed.
+Do not represent historical quotes as current sale conditions.
