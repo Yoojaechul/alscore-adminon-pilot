@@ -1,0 +1,25 @@
+# PT5504 pressure transmitter
+
+Independent information record; not a seller or a live inventory quote.
+Identifier: PT5504
+Brand: ifm electronic
+
+## Specifications
+- Application: Mobile machinery; liquids and gases
+- Pressure type: Relative
+- Measuring range: 0–10 bar
+- Analogue output: 4–20 mA
+- Supply voltage: 8–32 V DC
+- Process connection: G 1/4 external thread
+- Operating ambient temperature: −40 to +100 °C
+- Protection: IP67; IP69K (datasheet)
+- Datasheet revision: PT5504-00, 2023-04-13
+
+## Sources
+- https://www.ifm.com/gb/en/product/PT5504
+- https://media.ifm.com/dam/d3dc1888-8cd4-4e05-b055-f22fbb6372f7/Original/PT5504-00_EN-GB.pdf
+Source snapshot date: 2026-12-21
+Snapshot read: 2026-12-23T23:09:04.612218+09:00
+Last recorded source link state: pass
+Current price, stock and lead time: not independently confirmed.
+Do not represent historical quotes as current sale conditions.
