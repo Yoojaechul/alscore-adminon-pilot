@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ProductGroup",
+  "@id": "https://alscore.adminon.co.kr/products/banner-m18-3/#product",
+  "name": "M18-3 Series photoelectric sensors",
+  "url": "https://www.bannerengineering.com/us/en/products/sensors/photoelectric-sensors/m18-3-series.html",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Form factor",
+      "value": "18 mm threaded metal barrel"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Housing",
+      "value": "Nickel-plated brass"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Emitter",
+      "value": "Visible red light"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Ambient temperature",
+      "value": "−40 to +70 °C"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Sensing mode options",
+      "value": "Emitter/receiver, polarized retroreflective, retroreflective, diffuse, fixed field"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Document",
+      "value": "Product manual dated 10 Apr 2026"
+    }
+  ],
+  "subjectOf": [
+    {
+      "@type": "WebPage",
+      "url": "https://www.bannerengineering.com/us/en/products/sensors/photoelectric-sensors/m18-3-series.html"
+    }
+  ],
+  "model": "M18-3 Series",
+  "brand": {
+    "@type": "Brand",
+    "name": "Banner Engineering"
+  }
+}
