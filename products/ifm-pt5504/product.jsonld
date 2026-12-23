@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "@id": "https://alscore.adminon.co.kr/products/ifm-pt5504/#product",
+  "name": "PT5504 pressure transmitter",
+  "url": "https://www.ifm.com/gb/en/product/PT5504",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Application",
+      "value": "Mobile machinery; liquids and gases"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Pressure type",
+      "value": "Relative"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Measuring range",
+      "value": "0–10 bar"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Analogue output",
+      "value": "4–20 mA"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Supply voltage",
+      "value": "8–32 V DC"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Process connection",
+      "value": "G 1/4 external thread"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Operating ambient temperature",
+      "value": "−40 to +100 °C"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Protection",
+      "value": "IP67; IP69K (datasheet)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Datasheet revision",
+      "value": "PT5504-00, 2023-04-13"
+    }
+  ],
+  "subjectOf": [
+    {
+      "@type": "WebPage",
+      "url": "https://www.ifm.com/gb/en/product/PT5504"
+    },
+    {
+      "@type": "WebPage",
+      "url": "https://media.ifm.com/dam/d3dc1888-8cd4-4e05-b055-f22fbb6372f7/Original/PT5504-00_EN-GB.pdf"
+    }
+  ],
+  "model": "PT5504",
+  "brand": {
+    "@type": "Brand",
+    "name": "ifm electronic"
+  }
+}
