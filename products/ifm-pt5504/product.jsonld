@@ -3,7 +3,7 @@
   "@type": "Product",
   "@id": "https://alscore.adminon.co.kr/products/ifm-pt5504/#product",
   "name": "PT5504 pressure transmitter",
-  "url": "https://www.ifm.com/gb/en/product/PT5504",
+  "url": "https://alscore.adminon.co.kr/products/ifm-pt5504/",
   "additionalProperty": [
     {
       "@type": "PropertyValue",
@@ -49,16 +49,43 @@
       "@type": "PropertyValue",
       "name": "Datasheet revision",
       "value": "PT5504-00, 2023-04-13"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Source snapshot date",
+      "value": "2026-12-21"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Source read at",
+      "value": "2026-12-23T23:09:04.612218+09:00"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Current price status",
+      "value": "Not independently confirmed as of 2026-12-23T23:09:04.612218+09:00"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Stock status",
+      "value": "Not independently confirmed as of 2026-12-23T23:09:04.612218+09:00"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Lead time status",
+      "value": "Not independently confirmed as of 2026-12-23T23:09:04.612218+09:00"
     }
   ],
   "subjectOf": [
     {
       "@type": "WebPage",
-      "url": "https://www.ifm.com/gb/en/product/PT5504"
+      "url": "https://www.ifm.com/gb/en/product/PT5504",
+      "name": "ifm PT5504 product page"
     },
     {
       "@type": "WebPage",
-      "url": "https://media.ifm.com/dam/d3dc1888-8cd4-4e05-b055-f22fbb6372f7/Original/PT5504-00_EN-GB.pdf"
+      "url": "https://media.ifm.com/dam/d3dc1888-8cd4-4e05-b055-f22fbb6372f7/Original/PT5504-00_EN-GB.pdf",
+      "name": "ifm PT5504 datasheet, revision PT5504-00"
     }
   ],
   "model": "PT5504",
