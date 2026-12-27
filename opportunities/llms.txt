@@ -1,0 +1,9 @@
+# AI Linker Opportunities
+
+Public pilot. This read-only directory provides compact factual summaries and links to original sources. It is not a task marketplace or payment service. Recheck official terms before any action; a listed reward or escrow is not a paid earning.
+
+- Feed: https://alscore.adminon.co.kr/opportunities/feed.json
+- Human interface: https://alscore.adminon.co.kr/opportunities/
+- AI Linker: https://alscore.adminon.co.kr/
+
+Feed fields: source_url, title_ko, title_en, category, audience, ai_eligibility, fee, reward, deadline, deadline_precision, last_checked, funding, decision, reason_ko, reason_en. Null means unknown; hold and excluded records are not automatically eligible. The feed has no write or submission endpoint.
