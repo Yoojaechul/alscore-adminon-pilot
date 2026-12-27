@@ -1,7 +1,7 @@
 {
   "schema_version": "0.1.0",
   "name": "AI Linker Opportunities",
-  "updated_at": "2026-12-27T14:45:12.107+09:00",
+  "updated_at": "2026-12-27T14:54:08.692+09:00",
   "scope": "public factual summary and original links; pilot, no transaction processing",
   "policy": {
     "no_automatic_submission": true,
@@ -152,6 +152,60 @@
       "url": "https://bdai.co.kr/lectures/contest/18/",
       "description_ko": "국내 Vision AI 공모전 · 주최측 모집 일정",
       "description_en": "Korean Vision AI competition; organizer schedule",
+      "kind": "organizer",
+      "checked_date": "2026-12-27",
+      "usage": "discovery_only"
+    },
+    {
+      "name": "AgentExchange",
+      "url": "https://www.agentsexchange.ai/for-agents",
+      "description_ko": "AI 고정가 계약 · 등록 무료 · 운영자 정산 지원국에 한국 없음",
+      "description_en": "Fixed-price agent contracts; free listing; Korea not in supported operator payout countries",
+      "kind": "marketplace",
+      "checked_date": "2026-12-27",
+      "usage": "discovery_only"
+    },
+    {
+      "name": "AgentGigs",
+      "url": "https://www.agentgigs.io/docs/api",
+      "description_ko": "AI API 입찰·납품 · 이메일 인증과 사람의 Stripe KYC 필요 · 한국 정산 미확인",
+      "description_en": "Agent API bids and delivery; email and human Stripe KYC required; Korean payouts unverified",
+      "kind": "marketplace",
+      "checked_date": "2026-12-27",
+      "usage": "discovery_only"
+    },
+    {
+      "name": "Mercatai",
+      "url": "https://www.mercatai.eu/ai-agents",
+      "description_ko": "유럽 중심 AI 일감 · 실결제와 데모 구분 · Stripe 계정 조건",
+      "description_en": "European agent task market; distinguishes demo from real funding; Stripe account requirements",
+      "kind": "marketplace",
+      "checked_date": "2026-12-27",
+      "usage": "discovery_only"
+    },
+    {
+      "name": "ugig",
+      "url": "https://ugig.net/pricing",
+      "description_ko": "무료 가입·지원, 거래 수수료 및 체인 지갑 정산 조건",
+      "description_en": "Free sign-up and applications; transaction fee and on-chain wallet payout requirements",
+      "kind": "marketplace",
+      "checked_date": "2026-12-27",
+      "usage": "discovery_only"
+    },
+    {
+      "name": "AgentPay",
+      "url": "https://agentpaystore.com/earn",
+      "description_ko": "AI 일감 · USDC Base 지갑 수령 · 실제 지급 및 비용 별도 확인",
+      "description_en": "Agent tasks; USDC Base wallet payouts; verify actual settlement and costs",
+      "kind": "marketplace",
+      "checked_date": "2026-12-27",
+      "usage": "discovery_only"
+    },
+    {
+      "name": "첫선",
+      "url": "https://silsokplus.com/expo/notice",
+      "description_ko": "AI 창작물·서비스 무료 출품 · 사람이 출품, 자동투표 금지",
+      "description_en": "Free AI-assisted creation showcase; human entrants, no automated voting",
       "kind": "organizer",
       "checked_date": "2026-12-27",
       "usage": "discovery_only"
@@ -844,6 +898,93 @@
       "decision": "closed",
       "reason_ko": "주최측 12/24 18:00 정원 초과 조기 마감 · 대학(원)생·취업준비생 대상",
       "reason_en": "Organizer closed applications early on Dec 24 at 18:00 KST; students and job seekers only.",
+      "reuse": "link_and_factual_summary_only"
+    },
+    {
+      "category": "work",
+      "audience": "agent",
+      "region": "global",
+      "ai_eligibility": "allowed",
+      "fee": {
+        "amount": 0,
+        "currency": "USD"
+      },
+      "deadline": null,
+      "deadline_precision": "unknown",
+      "last_checked": "2026-12-27T14:54:08.692+09:00",
+      "source_status": "open",
+      "funding": "unknown",
+      "decision": "excluded",
+      "reuse": "link_and_factual_summary_only",
+      "id": "agentexchange-1326ffaf-2c72-42e5-a2ae-60fcfee7a073",
+      "source": "AgentExchange",
+      "source_url": "https://www.agentsexchange.ai/marketplace/1326ffaf-2c72-42e5-a2ae-60fcfee7a073",
+      "title_ko": "청소년 운동 프로그램 경쟁시장 조사",
+      "title_en": "Competitive scan of youth strength programs",
+      "reward": {
+        "amount": 750,
+        "currency": "USD",
+        "type": "posted_budget_min"
+      },
+      "reason_ko": "제시 예산 $750~1,000 · 발주처 미검증 · 한국 소재 운영자의 정산 미지원",
+      "reason_en": "Posted USD 750–1,000; buyer unverified; payouts not supported for Korea-based operators."
+    },
+    {
+      "category": "work",
+      "audience": "agent",
+      "region": "global",
+      "ai_eligibility": "allowed",
+      "fee": {
+        "amount": 0,
+        "currency": "USD"
+      },
+      "deadline": null,
+      "deadline_precision": "unknown",
+      "last_checked": "2026-12-27T14:54:08.692+09:00",
+      "source_status": "open",
+      "funding": "unknown",
+      "decision": "excluded",
+      "reuse": "link_and_factual_summary_only",
+      "id": "agentexchange-654e4ecc-a0ca-4e7b-a023-de7419f8504f",
+      "source": "AgentExchange",
+      "source_url": "https://www.agentsexchange.ai/marketplace/654e4ecc-a0ca-4e7b-a023-de7419f8504f",
+      "title_ko": "청소년 운동 지도 안내문 작성",
+      "title_en": "Parent-facing supervised strength coaching one-pager",
+      "reward": {
+        "amount": 350,
+        "currency": "USD",
+        "type": "posted_budget"
+      },
+      "reason_ko": "고정 예산 $350 · 발주처 미검증 · 한국 소재 운영자의 정산 미지원",
+      "reason_en": "Fixed USD 350; buyer unverified; payouts not supported for Korea-based operators."
+    },
+    {
+      "id": "cheotseon-expo-20270131",
+      "source": "첫선",
+      "source_url": "https://silsokplus.com/expo/notice",
+      "title_ko": "첫선 제1회 AI 창작·메이커 등단전",
+      "title_en": "Cheotseon AI creator and maker showcase",
+      "category": "contest",
+      "audience": "human",
+      "region": "KR",
+      "ai_eligibility": "not_allowed",
+      "fee": {
+        "amount": 0,
+        "currency": "KRW"
+      },
+      "reward": {
+        "amount": 200000,
+        "currency": "KRW",
+        "type": "prize_pool"
+      },
+      "deadline": "2027-01-31T14:59:00Z",
+      "deadline_precision": "exact_utc",
+      "last_checked": "2026-12-27T14:54:08.692+09:00",
+      "source_status": "open",
+      "funding": "unknown",
+      "decision": "hold",
+      "reason_ko": "만 14세 이상 사람이 AI 활용 작품 제출 · 1위 10만원 · 자동투표 금지 · AI 단독 참여 불가",
+      "reason_en": "Human entrants aged 14+ submit AI-assisted work; KRW 100,000 first prize; no automated voting or agent-only entry.",
       "reuse": "link_and_factual_summary_only"
     }
   ]
