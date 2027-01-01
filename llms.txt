@@ -6,3 +6,6 @@ Public product information pilot. Independent records, not the seller.
 - [PT5504 pressure transmitter](https://alscore.adminon.co.kr/products/ifm-pt5504/): [facts](https://alscore.adminon.co.kr/products/ifm-pt5504/facts.txt)
 - [M18-3 Series photoelectric sensors](https://alscore.adminon.co.kr/products/banner-m18-3/): [facts](https://alscore.adminon.co.kr/products/banner-m18-3/facts.txt)
 - [2027 Digital Planner](https://alscore.adminon.co.kr/products/kueqrv/): [facts](https://alscore.adminon.co.kr/products/kueqrv/facts.txt)
+
+## Research publications
+- [December 2026 monthly research brief](https://alscore.adminon.co.kr/monthly-2026-12.html): AI search, shopping-agent evaluation, attribution and ordering interfaces (2027-01-01; Korean with English summary).
